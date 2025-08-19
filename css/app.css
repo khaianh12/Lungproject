@@ -1,0 +1,72 @@
+body{
+    background: url('../images/background.jpeg');
+    background-size: cover;
+    background-position-y: -60px;
+}
+.wrapper {
+    display: flex;               
+    text-align: Center;    
+    background: rgba(255, 255, 255, 0.3); 
+    backdrop-filter: blur(10px); 
+    padding: 40px 60px;
+    border-radius: 20px;
+    position: absolute;
+    top: 40%; /* giữa chiều cao */
+    left: 7%; /* dịch sang trái 10% màn hình */
+    transform: translateY(-50%); 
+    
+
+}
+.welcome-text {
+    font-size: 35px;             
+    color: #000;                 
+    font-weight: bold;
+}
+
+.wrapperj {
+    display: flex;               
+    text-align: Center;    
+    background: rgba(80, 157, 230, 0.3);  
+    padding: 20px 50px;
+    border-radius: 50px;
+    position: absolute;
+    Top: 60%;
+    left: 7%; 
+    transform: translateY(-50%); 
+}
+
+.top-bar {
+    background-color: white; 
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+}
+.menu {
+    display: flex;
+    gap: 20px; 
+}
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+.menu a:hover {
+    color: #0066cc;
+}
+.logo img {
+    height: 50px;  
+    width: auto;    
+}
+body {
+    margin: 0;
+    Padding: 0;
+}
+.user-icon img {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    cursor: pointer;
+}

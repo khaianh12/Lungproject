@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE-edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/reset.css">
+        <link rel="stylesheet" href="css/NC.css">
+        <title>Nghiên cứu của Lung Project</title>
+    </head>
+    <body>
+        <header class="top-bar">
+            <div class="logo">
+                <img src="/images/logo.png" alt="LUNG PROJECT">
+            </div>
+            <div>
+                <h1 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">NGHIÊN CỨU</h1>
+            </DIV>
+             <div class="user-icon">
+                <img src="/images/avatar.png" alt="User">
+            </div>
+        </header>
+        <div class="slider">
+            <div class="slides">
+                <img src="file-8y91gWfsR6vWMEsD1rDxM2.png" alt="Slide 1">
+                <img src="file-8y91gWfsR6vWMEsD1rDxM2.png" alt="Slide 2">
+                <img src="file-8y91gWfsR6vWMEsD1rDxM2.png" alt="Slide 3">
+            </div>
+             <button class="prev">&#10094;</button>
+             <button class="next">&#10095;</button>
+            <div class="dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+        <script>
+            const slides = document.querySelector('.slides');
+            const images = document.querySelectorAll('.slides img');
+            const dots = document.querySelectorAll('.dot');
+            let currentIndex = 0;
+            function showSlide(index) {
+                if(index >= images.length) currentIndex = 0;
+                else if(index < 0) currentIndex = images.length - 1;
+                else currentIndex = index;
+                slides.style.transform = 'translateX(' + (-800 * currentIndex) + 'px)';
+                dots.forEach(dot => dot.classList.remove('active'));
+                dots[currentIndex].classList.add('active');
+            }
+            document.querySelector('.next').addEventListener('click', () => showSlide(currentIndex + 1));
+            document.querySelector('.prev').addEventListener('click', () => showSlide(currentIndex - 1));
+            dots.forEach((dot, i) => {
+                dot.addEventListener('click', () => showSlide(i));
+            });
+            setInterval(() => showSlide(currentIndex + 1), 5000);
+        </script>
+    </body>
+
+
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE-edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/reset.css">
+        <link rel="stylesheet" href="css/page2.css">
+        <title>LUNG PROJECT</title>
+    </head>
+    <body>
+        <div class="section-blue">
+            <h1>Lung Pro-Ject</h1>
+            <p>AI chuẩn đoán khả năng di căn của khối u từ ung thư phổi, đề xuất phác đồ điều trị cá nhân hóa<br>và khả năng thích nghi của bệnh nhân với phác đồ điều trị</p>
+         </div> 
+         <div class="section-white" id="contact">
+            <h2>Gửi thông tin cho AI<br>Phần thông tin lâm sàng</h2>
+            <form id="contactForm">
+                <label for="name">Họ và tên:</label><br>
+                <input type="text" id="name" name="name" placeholder="Nhập họ và tên" required><br><br>
+                <label for="email">Năm sinh:</label><br>
+                <input type="number" id="birthyear" name="Năm sinh" placeholder="Nhập năm sinh" min="1900" max="2025" required><br><br>
+                <form>
+                    <p>Giới tính:</p>
+                    <div style="display: flex; gap: 20px; align-items: center;">
+                        <label><input type="radio" name="gender" value="male"> Nam</label>
+                        <label><input type="radio" name="gender" value="female"> Nữ</label>
+                    </div>
+                    <br>
+                    <button type="submit">Gửi</button>
+                </form>
+            </form>
+        </div>
+        
+    </body>
+
+
+</html>
